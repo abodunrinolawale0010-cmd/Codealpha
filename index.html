@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore beautiful photography with Pixel Gallery.">
+    <title>Pixel Gallery | Creative Photography</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="#" class="logo">
+                Pixel<span>Gallery.</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#about">About</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="container hero-content">
+
+            <p class="hero-label">WELCOME TO PIXEL GALLERY</p>
+
+            <h1>
+                Discover the Art of
+                <span>Photography.</span>
+            </h1>
+
+            <p class="hero-description">
+                Explore a beautiful collection of photographs
+                capturing nature, technology, architecture
+                and everyday life.
+            </p>
+
+            <a href="#gallery" class="hero-button">
+                Explore Gallery
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- GALLERY SECTION -->
+    <main class="gallery-section" id="gallery">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="section-label">OUR COLLECTION</p>
+                <h2>Discover Gallery</h2>
+                <p>Explore our curated collection of photographs.</p>
+            </div>
+
+
+            <!-- SEARCH -->
+            <div class="gallery-search">
+
+                <input
+                    type="search"
+                    id="imageSearch"
+                    placeholder="Search images by title..."
+                    aria-label="Search gallery images"
+                >
+
+                <span class="search-icon">⌕</span>
+
+            </div>
+
+
+            <!-- CATEGORY FILTERS -->
+            <div class="filter-buttons">
+
+                <button class="filter-btn active"
+                    data-filter="all">All</button>
+
+                <button class="filter-btn"
+                    data-filter="nature">Nature</button>
+
+                <button class="filter-btn"
+                    data-filter="technology">Technology</button>
+
+                <button class="filter-btn"
+                    data-filter="architecture">Architecture</button>
+
+                <button class="filter-btn"
+                    data-filter="lifestyle">Lifestyle</button>
+
+            </div>
+
+
+            <!-- IMAGE COUNT -->
+            <div class="gallery-info">
+                <span>Our photographs</span>
+                <span id="imageCount">12 Images</span>
+            </div>
+
+
+            <!-- IMAGE GRID -->
+            <div class="gallery-grid" id="galleryGrid">
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- LIGHTBOX -->
+    <div
+        class="lightbox"
+        id="lightbox"
+        aria-hidden="true"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Image viewer"
+    >
+
+        <button
+            class="lightbox-close"
+            id="closeLightbox"
+            aria-label="Close image viewer"
+        >&times;</button>
+
+        <button
+            class="lightbox-prev"
+            id="prevImage"
+            aria-label="Previous image"
+        >&#10094;</button>
+
+        <div class="lightbox-content">
+
+            <img
+                src=""
+                alt=""
+                id="lightboxImage"
+            >
+
+            <div class="lightbox-caption">
+
+                <h3 id="lightboxTitle"></h3>
+
+                <p id="lightboxCategory"></p>
+
+            </div>
+
+        </div>
+
+        <button
+            class="lightbox-next"
+            id="nextImage"
+            aria-label="Next image"
+        >&#10095;</button>
+
+    </div>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+
+        <div class="container about-content">
+
+            <p class="section-label">ABOUT US</p>
+
+            <h2>Photography Beyond Imagination</h2>
+
+            <p>
+                Pixel Gallery is a creative photography gallery
+                designed to showcase beautiful images from
+                different categories. Discover, explore and
+                appreciate the beauty captured through a lens.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <p>
+                &copy; 2026 Pixel Gallery.
+                All Rights Reserved.
+            </p>
+
+            <p>Designed for CodeAlpha Frontend Development Task 1.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
